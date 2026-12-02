@@ -9,6 +9,10 @@
   employer's questions first, and returns the link once the user's own answers
   meet the employer's requirements. The tool reference lists
   `screening_answers`.
+- `find-remote-jobs` covers `hide_ai_training` on `search_jobs`, which leaves
+  out AI training roles (data annotation, AI tutoring, model evaluation and
+  RLHF gig work) for users who say they don't want them. The tool reference
+  lists it.
 
 ## 1.0.3
 

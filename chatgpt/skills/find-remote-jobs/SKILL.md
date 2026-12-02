@@ -30,6 +30,9 @@ expectations from it. Say which profile facts you used.
   `salaryDesc` to lead with pay.
 - `worldwide: true` returns only jobs open to every country.
   `exclude_worldwide: true` with a country returns only jobs specific to it.
+- `hide_ai_training: true` leaves out AI training roles: data annotation, AI
+  tutoring, model evaluation and RLHF gig work. Set it only when the user says
+  they don't want that kind of work. Leave it off for anyone looking for it.
 - `get_jobs` browses the latest jobs with no keyword.
 - Results are paged. Fetch the next `page` only when the first page is not
   enough.
