@@ -60,8 +60,9 @@ long it is kept, and how to contact us. Questions: hi@himalayas.app.
 | `/himalayas:find-talent` | Searches candidates and shortlists the best fits. |
 
 In Claude chat you can also just ask, for example "find remote product design
-jobs I can do from Canada", "what does a senior data engineer earn in
-Germany?" or "post this job for us".
+jobs I can do from Canada, no AI training roles", "what does a senior data
+engineer earn in Germany?" or "post this job for us". Searches include AI
+training roles unless you ask to leave them out.
 
 ## Skills
 
