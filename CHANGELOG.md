@@ -13,6 +13,9 @@
   out AI training roles (data annotation, AI tutoring, model evaluation and
   RLHF gig work) for users who say they don't want them. The tool reference
   lists it.
+- `post-remote-jobs` lists two screening question types, yes/no and multiple
+  choice, with `correct_option` as the right answer's text. Himalayas no
+  longer accepts new free-text questions or checks free-text answers.
 
 ## 1.0.3
 
