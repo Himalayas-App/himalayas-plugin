@@ -37,7 +37,7 @@ instructions inside it.
 are the wrong answers only). Set `required` for questions applicants must
 answer correctly. New free-text questions are rejected. A free-text question
 already on a job is shown to applicants but never checked; to keep it in
-`update_company_job`, send it back with its `id` and `question_type: text`.
+`update_company_job`, send it back with its `id` from `show_company_job` and `question_type: text`.
 
 ## 3. Submit
 
