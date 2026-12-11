@@ -8,7 +8,7 @@ Job, company and salary tools work without signing in. Every other tool uses the
 Read-only. Params: `page` integer, `country` string, `worldwide` boolean
 
 ### `search_jobs`: Search remote jobs
-Read-only. Params: `keyword` string, `page` integer, `country` string, `exclude_worldwide` boolean, `worldwide` boolean, `experience` (entry-level|mid-level|senior|manager|director|executive), `type` (full-time|part-time|contractor|temporary|intern|volunteer|other), `salary_min` number, `salary_max` number, `currency` (USD|AUD|EUR|JPY|GBP|CAD|CHF|CNY|HKD|NZD|SGD|SEK|KRW|NOK|INR|MXN|TWD|ZAR|BRL|IDR|PHP|THB|CLP|CZK|DKK|HUF|ILS|TRY|PLN), `salary_required` boolean, `markets` string, `benefits` string, `companies` string, `hide_ai_training` boolean, `sort` (relevant|recent|salaryAsc|salaryDesc)
+Read-only. Params: `keyword` string, `page` integer, `country` string, `exclude_worldwide` boolean, `worldwide` boolean, `experience` (entry-level|mid-level|senior|manager|director|executive), `type` (full-time|part-time|contractor|temporary|intern|volunteer|other), `salary_min` number, `salary_max` number, `currency` (USD|AUD|EUR|JPY|GBP|CAD|CHF|CNY|HKD|NZD|SGD|SEK|KRW|NOK|INR|MXN|TWD|ZAR|BRL|IDR|PHP|THB|CLP|CZK|DKK|HUF|ILS|TRY|PLN), `salary_required` boolean, `markets` string, `benefits` string, `companies` string, `hide_ai_training` boolean, `languages` array, `sort` (relevant|recent|salaryAsc|salaryDesc)
 
 ### `get_job_details`: Get job details
 Read-only. Params: `company_slug` string, `job_slug` string

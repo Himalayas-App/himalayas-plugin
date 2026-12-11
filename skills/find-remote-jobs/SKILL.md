@@ -1,6 +1,6 @@
 ---
 name: find-remote-jobs
-description: Search Himalayas for remote jobs that fit the user, by role, country, seniority, employment type, salary, category, benefits or company, and shortlist them with the details that matter. Use when the user asks to find, browse or compare remote jobs, asks what jobs fit their profile or a location, or wants new matches since they last checked.
+description: Search Himalayas for remote jobs that fit the user, by role, country, seniority, employment type, salary, category, benefits, company or the language the work is in, and shortlist them with the details that matter. Use when the user asks to find, browse or compare remote jobs, asks what jobs fit their profile or a location, or wants new matches since they last checked.
 ---
 
 # Find remote jobs
@@ -18,7 +18,7 @@ Ask only for what the user has not said and the search needs:
   abbreviated or misspelt.
 - Optional: seniority (`experience`), employment `type`, a salary floor
   (`salary_min` with `currency`), `salary_required`, `markets` (categories),
-  `benefits` or `companies`.
+  `benefits`, `companies` or the spoken `languages` the work is in.
 
 If the user is signed in and asks for jobs that fit them, read
 `get_my_profile` first and take the role, location, work permits and salary
@@ -33,6 +33,12 @@ expectations from it. Say which profile facts you used.
 - `hide_ai_training: true` leaves out AI training roles: data annotation, AI
   tutoring, model evaluation and RLHF gig work. Set it only when the user says
   they don't want that kind of work. Leave it off for anyone looking for it.
+- `languages` takes ISO 639-1 codes for the spoken languages the work is in,
+  such as `["de"]` for German-speaking jobs or `["es", "pt"]`. A job matches
+  when any of them is required, preferred or the language the ad is written
+  in. Leave English out unless it is the only language asked for. Don't use it
+  for programming languages, or when the language is the job itself (a Spanish
+  teacher or a French translator): search those by keyword.
 - `get_jobs` browses the latest jobs with no keyword.
 - Results are paged. Fetch the next `page` only when the first page is not
   enough.
