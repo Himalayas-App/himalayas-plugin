@@ -1,10 +1,7 @@
 # Changelog
 
-## 1.0.4
+## 1.0.5
 
-- Descriptions call Himalayas a remote job board, the words people use for
-  it, in every manifest, the README and the `himalayas-basics` skill. No
-  skill, command or tool changed.
 - `apply-to-jobs` covers screening questions: `get_apply_link` may list an
   employer's questions first, and returns the link once the user's own answers
   meet the employer's requirements. The tool reference lists
@@ -23,6 +20,14 @@
 - `apply-to-jobs` and `track-applications` cover jobs that take applications
   on Himalayas: `get_apply_link` returns a link to the form there, and the job
   is marked as applied only when the user submits it.
+- The tool reference lists `countries` on `create_company_job` and
+  `update_company_job`, and `apply_on_himalayas` on `update_company_job`.
+
+## 1.0.4
+
+- Descriptions call Himalayas a remote job board, the words people use for
+  it, in every manifest, the README and the `himalayas-basics` skill. No
+  skill, command or tool changed.
 
 ## 1.0.3
 

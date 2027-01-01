@@ -194,10 +194,10 @@ Read-only. Params: `page` integer
 Read-only. Params: `job_slug` string
 
 ### `create_company_job`: Create company job
-Adds data; confirm first, and confirm separately before passing `extras`, which cost money. Posting is free; `extras` are paid and return a Stripe checkout link the user pays themselves. Params: `title` string, `description` string, `employment_type` (Full Time|Part Time|Contractor|Temporary|Intern|Volunteer|Other), `seniority` array, `app_link_or_email` string, `valid_through` string, `base_salary` number, `max_salary` number, `salary_country` string, `category_list` string, `skill_list` string, `draft` boolean, `screening_questions` array, `extras` array
+Adds data; confirm first, and confirm separately before passing `extras`, which cost money. Posting is free; `extras` are paid and return a Stripe checkout link the user pays themselves. Params: `title` string, `description` string, `employment_type` (Full Time|Part Time|Contractor|Temporary|Intern|Volunteer|Other), `seniority` array, `app_link_or_email` string, `countries` array, `valid_through` string, `base_salary` number, `max_salary` number, `salary_country` string, `category_list` string, `skill_list` string, `draft` boolean, `screening_questions` array, `extras` array
 
 ### `update_company_job`: Update company job
-Changes, removes, sends or spends; always confirm. Returns a Stripe checkout link if the job has unpaid extras. Params: `job_slug` string, `title` string, `description` string, `employment_type` (Full Time|Part Time|Contractor|Temporary|Intern|Volunteer|Other), `seniority` array, `app_link_or_email` string, `valid_through` string, `base_salary` number, `max_salary` number, `salary_country` string, `category_list` string, `skill_list` string, `draft` boolean, `screening_questions` array
+Changes, removes, sends or spends; always confirm. Returns a Stripe checkout link if the job has unpaid extras. Params: `job_slug` string, `title` string, `description` string, `employment_type` (Full Time|Part Time|Contractor|Temporary|Intern|Volunteer|Other), `seniority` array, `app_link_or_email` string, `apply_on_himalayas` boolean, `countries` array, `valid_through` string, `base_salary` number, `max_salary` number, `salary_country` string, `category_list` string, `skill_list` string, `draft` boolean, `screening_questions` array
 
 ### `delete_company_job`: Delete company job
 Changes, removes, sends or spends; always confirm. Params: `job_slug` string
