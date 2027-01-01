@@ -20,6 +20,9 @@
 - `post-remote-jobs` lists two screening question types, yes/no and multiple
   choice, with `correct_option` as the right answer's text. Himalayas no
   longer accepts new free-text questions or checks free-text answers.
+- `apply-to-jobs` and `track-applications` cover jobs that take applications
+  on Himalayas: `get_apply_link` returns a link to the form there, and the job
+  is marked as applied only when the user submits it.
 
 ## 1.0.3
 
