@@ -107,7 +107,7 @@
         "demo_recording_url": "https://youtu.be/6F26Rrw7_Os"
       },
       "publication": {
-        "release_notes": "First release of Himalayas for ChatGPT and Codex. Search remote jobs, companies and salaries, manage your profile, documents and application tracker, and post jobs and contact candidates as an employer."
+        "release_notes": "The apply skills now cover employers that ask screening questions and employers that take applications on Himalayas, where the user checks and submits the form. Job search can filter by spoken language and leave out AI training roles. The tool reference matches the current tools."
       }
     }
   }
