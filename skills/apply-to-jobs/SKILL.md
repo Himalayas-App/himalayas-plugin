@@ -1,13 +1,13 @@
 ---
 name: apply-to-jobs
-description: Help the user apply to a remote job on Himalayas, from checking fit to a tailored resume and cover letter, saved application answers, the employer's apply link and interview practice. Use when the user wants to apply to a job, tailor a resume or cover letter to one, answer application questions, or prepare for an interview.
+description: Help the user apply to a remote job on Himalayas, from checking fit to a tailored resume and cover letter, saved application answers, the apply link and interview practice. Use when the user wants to apply to a job, tailor a resume or cover letter to one, answer application questions, or prepare for an interview.
 ---
 
 # Apply to jobs
 
 Follow [himalayas-basics](../himalayas-basics/SKILL.md) for the shared rules.
 Applying needs a Himalayas account. The user submits every application
-themselves on the employer's site.
+themselves, on the employer's site or on Himalayas.
 
 ## 1. Check fit
 
@@ -48,9 +48,11 @@ one after the user confirms.
 
 When the user has decided to apply, call `get_apply_link`, on any plan.
 Nothing about Plus ever holds this step back. It returns the
-employer's application link and marks the job as applied in the tracker. The
-user opens the link and submits the application. Never fill in the employer's
-form for them. The limit is 50 links per account per day.
+employer's application link and marks the job as applied in the tracker. If the
+employer takes applications on Himalayas, the link opens the form there
+instead, and the job is marked as applied only when the user submits it. The
+user opens the link and submits the application. Never fill in the form for
+them. The limit is 50 links per account per day.
 
 Some employers ask screening questions first. Then the reply lists the
 questions instead of the link. Ask the user each one and use their own
@@ -61,9 +63,9 @@ requirements, and no link when they don't. That reply doesn't say which answer
 missed, so don't retry with changed answers unless the user corrects one of
 their own.
 
-If the user ends up not applying to a job you got the link for (they compared
-it and passed, the form was blocked, or the posting is gone), record that
-before you finish: `update_job_status` with the tracker ID from the reply,
+If the link marked the job as applied and the user ends up not applying (they
+compared it and passed, the form was blocked, or the posting is gone), record
+that before you finish: `update_job_status` with the tracker ID from the reply,
 outcome `didnt_apply` and a reason (`job_closed` if the posting is gone).
 Otherwise it stays as applied and the user is asked whether they heard back.
 

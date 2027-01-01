@@ -15,7 +15,7 @@ The tracker and inbox need a Himalayas account.
 | Status | Meaning |
 | --- | --- |
 | `seen`, `saved` | Interested, not applied |
-| `applied` | Application sent (`get_apply_link` sets this) |
+| `applied` | Application sent (`get_apply_link` sets this, unless the employer takes applications on Himalayas) |
 | `interviewing` | In interviews |
 | `negotiation` | Negotiating an offer |
 | `hired` | Accepted an offer |
